@@ -1,6 +1,6 @@
 import type { NextRequest } from 'next/server'
 
-const BACKEND_URL = process.env.BACKEND_URL ?? 'http://127.0.0.1:8000'
+const BACKEND_URL = process.env.BACKEND_URL ?? 'http://buddy-quest-game.onrender.com'
 
 // FastAPI declares these collection routes with a trailing slash (`/tasks/`).
 // The bare form (`POST /tasks`) belongs to the backend's HTML form routes, so the
